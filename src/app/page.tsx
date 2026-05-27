@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import { DirectorDashboard } from '@/components/dashboard/director/DirectorDashboard'
 import { TrendingUp, CheckSquare, GraduationCap, Target, AlertTriangle } from 'lucide-react'
 import { Sidebar } from '@/components/layout/Sidebar'
 import { Header, DashboardView } from '@/components/layout/Header'
@@ -121,8 +122,10 @@ export default function DashboardPage() {
 
               <InsightsList insights={mockInsights} />
             </>
+          ) : activeTab === 'diretor' ? (
+            <DirectorDashboard />
           ) : (
-            /* Placeholder para as outras visões */
+            /* Placeholder para Coordenador e Pai */
             <div className="flex flex-col items-center justify-center py-32 text-center">
               <div className="w-16 h-16 rounded-full bg-surface-container-high flex items-center justify-center mb-4">
                 <span className="text-2xl">🚧</span>
